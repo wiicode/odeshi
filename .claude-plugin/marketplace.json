@@ -1,0 +1,9 @@
+{
+  "name": "opendeshi",
+  "owner": {
+    "name": "opendeshi"
+  },
+  "plugins": [
+    { "name": "odeshi", "source": "./" }
+  ]
+}

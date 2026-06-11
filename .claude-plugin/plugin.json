@@ -1,0 +1,10 @@
+{
+  "name": "odeshi",
+  "version": "0.0.2",
+  "description": "Mandatory adversarial review for Claude Code — 16 expert sub-agents that push back",
+  "author": {"name": "OpenDeshi authors"},
+  "license": "MIT",
+  "repository": "https://github.com/wiicode/odeshi",
+  "homepage": "https://github.com/wiicode/odeshi",
+  "keywords": ["opendeshi", "coordination", "multi-agent", "deliberation"]
+}

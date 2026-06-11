@@ -1,0 +1,7 @@
+*.swp
+*.local.json
+.*.done
+platform-snapshot.yaml
+platform-declaration.yaml
+generation-logs/
+MEMORY.md
